@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EstateFlow – Land & Property | Find Your Perfect Property</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ══════════════════════════════════════
+         NAVBAR
+    ══════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="nav-logo">
+                <img src="LOGO files/EstateFlow_Primary_Logo.png" alt="EstateFlow">
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#property-types">Properties</a></li>
+                <li><a href="#for-owners">For Owners</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-ghost">Log In</a>
+                <a href="#" class="btn btn-primary">Get Started</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ══════════════════════════════════════
+         HERO
+    ══════════════════════════════════════ -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-blob hero-blob-1"></div>
+            <div class="hero-blob hero-blob-2"></div>
+            <div class="hero-grid"></div>
+        </div>
+
+        <div class="container hero-inner">
+            <!-- Left: Content -->
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Cameroon's Digital Property Marketplace
+                </div>
+
+                <h1 class="hero-title">
+                    Find Your Perfect<br>
+                    <span class="title-accent">Property</span><br>
+                    With Ease
+                </h1>
+
+                <p class="hero-subtitle">
+                    EstateFlow centralises property listings across Cameroon. Search, filter, and connect with owners directly — no middlemen, no scattered information.
+                </p>
+
+                <!-- Search Card -->
+                <div class="search-card">
+                    <div class="search-tabs">
+                        <button class="search-tab active">Buy</button>
+                        <button class="search-tab">Rent</button>
+                        <button class="search-tab">Commercial</button>
+                    </div>
+                    <div class="search-form">
+                        <div class="search-field">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/>
+                                <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <input type="text" placeholder="Location (e.g. Buea, Douala, Yaounde…)">
+                        </div>
+                        <div class="search-divider"></div>
+                        <div class="search-field">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+                                <polyline points="9 22 9 12 15 12 15 22"/>
+                            </svg>
+                            <select>
+                                <option value="">Property Type</option>
+                                <option>House</option>
+                                <option>Apartment</option>
+                                <option>Commercial</option>
+                                <option>Land</option>
+                            </select>
+                        </div>
+                        <div class="search-divider"></div>
+                        <div class="search-field">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="1" x2="12" y2="23"/>
+                                <path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
+                            </svg>
+                            <select>
+                                <option value="">Price Range</option>
+                                <option>Under 1M FCFA</option>
+                                <option>1M – 5M FCFA</option>
+                                <option>5M – 20M FCFA</option>
+                                <option>20M+ FCFA</option>
+                            </select>
+                        </div>
+                        <button class="search-btn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <circle cx="11" cy="11" r="8"/>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                            </svg>
+                            Search
+                        </button>
+                    </div>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#" class="btn btn-primary btn-lg">
+                        Browse All Properties
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#" class="btn btn-outline-light btn-lg">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                        List Your Property
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right: Visual Cards -->
+            <div class="hero-visual">
+                <!-- Main Property Card -->
+                <div class="prop-card-float prop-card-main">
+                    <div class="prop-card-img">
+                        <div class="prop-img-bg house-bg"></div>
+                        <div class="prop-img-overlay"></div>
+                        <span class="prop-badge-tag">For Sale</span>
+                        <div class="prop-img-house">
+                            <svg viewBox="0 0 120 90" fill="none">
+                                <path d="M60 10L10 50H25V80H50V60H70V80H95V50H110L60 10Z" fill="white" opacity="0.9"/>
+                                <path d="M50 80V60H70V80" fill="#5aaddc" opacity="0.4"/>
+                                <rect x="42" y="38" width="14" height="12" fill="#5aaddc" opacity="0.3"/>
+                                <rect x="64" y="38" width="14" height="12" fill="#5aaddc" opacity="0.3"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="prop-card-body">
+                        <h4>3-Bedroom House</h4>
+                        <p class="prop-location">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            Molyko, Buea
+                        </p>
+                        <div class="prop-meta">
+                            <span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9H1v4h2m0-4v4m18-4h2v4h-2m0-4v4M3 13h18M5 9V7a2 2 0 012-2h10a2 2 0 012 2v2M9 21v-4a2 2 0 012-2h2a2 2 0 012 2v4"/></svg>
+                                3 beds
+                            </span>
+                            <span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H3a10 10 0 0010 10v-2a8 8 0 01-8-8z"/><path d="M21 12h-2a8 8 0 01-8 8v2a10 10 0 0010-10z"/></svg>
+                                2 baths
+                            </span>
+                            <span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+                                120 m²
+                            </span>
+                        </div>
+                        <div class="prop-footer">
+                            <span class="prop-price">12,000,000 FCFA</span>
+                            <button class="btn btn-sm btn-primary">View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Small Property Card -->
+                <div class="prop-card-float prop-card-small">
+                    <div class="prop-mini-img apt-bg"></div>
+                    <div class="prop-mini-info">
+                        <span class="mini-badge">For Rent</span>
+                        <p>2-Bed Apartment, Douala</p>
+                        <strong>80,000 FCFA/mo</strong>
+                    </div>
+                </div>
+
+                <!-- Stat Pills -->
+                <div class="hero-stat-pill pill-1">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>1,200+ Listings</span>
+                </div>
+                <div class="hero-stat-pill pill-2">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+                    <span>500+ Owners</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 80L60 69.3C120 58.7 240 37.3 360 32C480 26.7 600 37.3 720 42.7C840 48 960 48 1080 42.7C1200 37.3 1320 26.7 1380 21.3L1440 16V80H0Z" fill="#f8fafc"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         STATS BAR
+    ══════════════════════════════════════ -->
+    <section class="stats-bar">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <span class="stat-number">1,200+</span>
+                <span class="stat-label">Properties Listed</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number">500+</span>
+                <span class="stat-label">Property Owners</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number">15+</span>
+                <span class="stat-label">Cities Covered</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number">3,800+</span>
+                <span class="stat-label">Registered Users</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         FEATURES
+    ══════════════════════════════════════ -->
+    <section class="features section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Platform Features</span>
+                <h2>Everything You Need in One Place</h2>
+                <p>EstateFlow brings together all the tools buyers, tenants, and property owners need to connect efficiently and transparently.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon sky-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                        </svg>
+                    </div>
+                    <h3>Smart Search & Filter</h3>
+                    <p>Find properties instantly by location, price range, and property type. Our advanced filters save you time and show only what matches your needs.</p>
+                </div>
+
+                <div class="feature-card feature-card-highlight">
+                    <div class="feature-icon white-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+                            <polyline points="9 22 9 12 15 12 15 22"/>
+                        </svg>
+                    </div>
+                    <h3>Property Listings</h3>
+                    <p>Owners upload property details, photos, pricing, and descriptions — instantly reaching thousands of verified buyers and tenants on one platform.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon green-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                        </svg>
+                    </div>
+                    <h3>Direct Messaging</h3>
+                    <p>Send messages directly to property owners. No phone-tag, no middlemen — just clear, efficient communication between buyers and sellers.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon sky-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                            <line x1="16" y1="2" x2="16" y2="6"/>
+                            <line x1="8" y1="2" x2="8" y2="6"/>
+                            <line x1="3" y1="10" x2="21" y2="10"/>
+                        </svg>
+                    </div>
+                    <h3>Meeting Requests</h3>
+                    <p>Schedule property viewings directly through the platform. Propose dates, confirm meetings, and manage your appointments all in one place.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon amber-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Secure Authentication</h3>
+                    <p>Your account is protected with robust registration and login mechanisms, ensuring only authorised users access the platform securely.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon navy-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M19.07 4.93a10 10 0 010 14.14M4.93 4.93a10 10 0 000 14.14"/>
+                            <path d="M15.54 8.46a5 5 0 010 7.07M8.46 8.46a5 5 0 000 7.07"/>
+                        </svg>
+                    </div>
+                    <h3>Admin Control Panel</h3>
+                    <p>A dedicated admin dashboard for managing users, approving listings, monitoring activity, and keeping the platform safe and trustworthy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         HOW IT WORKS
+    ══════════════════════════════════════ -->
+    <section class="how-it-works section" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Simple Process</span>
+                <h2>Get Started in 3 Easy Steps</h2>
+                <p>Whether you're searching for a property or listing one, EstateFlow makes the entire process effortless.</p>
+            </div>
+
+            <div class="steps-tabs-row">
+                <button class="steps-tab active" data-target="buyers">For Buyers & Tenants</button>
+                <button class="steps-tab" data-target="owners">For Property Owners</button>
+            </div>
+
+            <div class="steps-content active" id="steps-buyers">
+                <div class="steps-grid">
+                    <div class="step-item">
+                        <div class="step-number-badge">01</div>
+                        <div class="step-icon-wrap sky-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                        </div>
+                        <h3>Create Your Account</h3>
+                        <p>Register for free with your name, email, and phone number. Your account is your gateway to thousands of verified properties across Cameroon.</p>
+                    </div>
+                    <div class="step-connector">
+                        <svg viewBox="0 0 100 24" fill="none" preserveAspectRatio="none">
+                            <path d="M0 12 Q25 4 50 12 Q75 20 100 12" stroke="#5aaddc" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+                            <polyline points="90 8 100 12 90 16" stroke="#5aaddc" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number-badge">02</div>
+                        <div class="step-icon-wrap sky-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                            </svg>
+                        </div>
+                        <h3>Search & Filter</h3>
+                        <p>Use our smart search to filter properties by location, price range, and type. Browse detailed listings with photos and full descriptions.</p>
+                    </div>
+                    <div class="step-connector">
+                        <svg viewBox="0 0 100 24" fill="none" preserveAspectRatio="none">
+                            <path d="M0 12 Q25 4 50 12 Q75 20 100 12" stroke="#5aaddc" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+                            <polyline points="90 8 100 12 90 16" stroke="#5aaddc" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number-badge">03</div>
+                        <div class="step-icon-wrap sky-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                            </svg>
+                        </div>
+                        <h3>Connect & Schedule</h3>
+                        <p>Message property owners directly, request viewings, and arrange meetings — all within the platform without ever leaving EstateFlow.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="steps-content" id="steps-owners">
+                <div class="steps-grid">
+                    <div class="step-item">
+                        <div class="step-number-badge green-badge">01</div>
+                        <div class="step-icon-wrap green-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                        </div>
+                        <h3>Register as an Owner</h3>
+                        <p>Create your owner profile with your contact details. A quick verification process ensures only genuine property owners list on the platform.</p>
+                    </div>
+                    <div class="step-connector">
+                        <svg viewBox="0 0 100 24" fill="none" preserveAspectRatio="none">
+                            <path d="M0 12 Q25 4 50 12 Q75 20 100 12" stroke="#3d7a5e" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+                            <polyline points="90 8 100 12 90 16" stroke="#3d7a5e" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number-badge green-badge">02</div>
+                        <div class="step-icon-wrap green-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                                <polyline points="17 8 12 3 7 8"/>
+                                <line x1="12" y1="3" x2="12" y2="15"/>
+                            </svg>
+                        </div>
+                        <h3>Upload Your Listing</h3>
+                        <p>Add property details, upload photos, set your price, and publish. Your listing goes live instantly for thousands of buyers and tenants to see.</p>
+                    </div>
+                    <div class="step-connector">
+                        <svg viewBox="0 0 100 24" fill="none" preserveAspectRatio="none">
+                            <path d="M0 12 Q25 4 50 12 Q75 20 100 12" stroke="#3d7a5e" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+                            <polyline points="90 8 100 12 90 16" stroke="#3d7a5e" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number-badge green-badge">03</div>
+                        <div class="step-icon-wrap green-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 00-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 010 7.75"/>
+                            </svg>
+                        </div>
+                        <h3>Receive Inquiries</h3>
+                        <p>Respond to buyer messages, manage meeting requests, and update your listings anytime from your personalised owner dashboard.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         PROPERTY TYPES
+    ══════════════════════════════════════ -->
+    <section class="property-types section" id="property-types">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Browse by Category</span>
+                <h2>Find the Right Property Type</h2>
+                <p>From residential homes to commercial spaces and raw land — EstateFlow covers every property category you need.</p>
+            </div>
+
+            <div class="types-grid">
+                <!-- House -->
+                <div class="type-card">
+                    <div class="type-visual">
+                        <div class="type-icon-bg sky-pale">
+                            <svg viewBox="0 0 64 64" fill="none">
+                                <path d="M32 8L6 28H14V56H26V40H38V56H50V28H58L32 8Z" fill="#5aaddc" opacity="0.25"/>
+                                <path d="M32 10L8 30H16V56H28V40H36V56H48V30H56L32 10Z" stroke="#1a2744" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
+                                <rect x="26" y="40" width="12" height="16" fill="#5aaddc" opacity="0.15"/>
+                                <rect x="19" y="34" width="8" height="7" rx="1" fill="#5aaddc" opacity="0.3"/>
+                                <rect x="37" y="34" width="8" height="7" rx="1" fill="#5aaddc" opacity="0.3"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="type-info">
+                        <h3>Houses</h3>
+                        <p>Single and multi-family homes for sale or rent across Cameroon's major cities.</p>
+                        <div class="type-count">340+ listings</div>
+                        <a href="#" class="type-link">
+                            Browse Houses
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Apartment -->
+                <div class="type-card type-card-featured">
+                    <div class="type-visual">
+                        <div class="type-icon-bg navy-pale">
+                            <svg viewBox="0 0 64 64" fill="none">
+                                <rect x="12" y="16" width="40" height="40" rx="2" fill="white" opacity="0.15"/>
+                                <rect x="12" y="16" width="40" height="40" rx="2" stroke="white" stroke-width="2" fill="none"/>
+                                <rect x="18" y="22" width="8" height="7" rx="1" fill="white" opacity="0.5"/>
+                                <rect x="30" y="22" width="8" height="7" rx="1" fill="white" opacity="0.5"/>
+                                <rect x="42" y="22" width="6" height="7" rx="1" fill="white" opacity="0.5"/>
+                                <rect x="18" y="34" width="8" height="7" rx="1" fill="white" opacity="0.5"/>
+                                <rect x="30" y="34" width="8" height="7" rx="1" fill="white" opacity="0.5"/>
+                                <rect x="42" y="34" width="6" height="7" rx="1" fill="white" opacity="0.5"/>
+                                <rect x="26" y="46" width="12" height="10" rx="1" fill="white" opacity="0.35"/>
+                                <line x1="8" y1="56" x2="56" y2="56" stroke="white" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="type-info">
+                        <h3>Apartments</h3>
+                        <p>Modern flats and studio apartments available for rent in prime urban locations.</p>
+                        <div class="type-count">520+ listings</div>
+                        <a href="#" class="type-link type-link-light">
+                            Browse Apartments
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Commercial -->
+                <div class="type-card">
+                    <div class="type-visual">
+                        <div class="type-icon-bg green-pale">
+                            <svg viewBox="0 0 64 64" fill="none">
+                                <rect x="10" y="28" width="44" height="28" rx="2" fill="#3d7a5e" opacity="0.2"/>
+                                <rect x="10" y="28" width="44" height="6" fill="#3d7a5e" opacity="0.4"/>
+                                <rect x="16" y="18" width="32" height="10" rx="1" fill="#3d7a5e" opacity="0.25"/>
+                                <rect x="22" y="10" width="20" height="8" rx="1" fill="#3d7a5e" opacity="0.2"/>
+                                <rect x="14" y="40" width="10" height="10" rx="1" fill="#3d7a5e" opacity="0.45"/>
+                                <rect x="30" y="40" width="10" height="10" rx="1" fill="#3d7a5e" opacity="0.45"/>
+                                <rect x="46" y="40" width="6" height="10" rx="1" fill="#3d7a5e" opacity="0.45"/>
+                                <line x1="6" y1="56" x2="58" y2="56" stroke="#3d7a5e" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="type-info">
+                        <h3>Commercial</h3>
+                        <p>Offices, shops, and warehouse spaces tailored for businesses of all sizes.</p>
+                        <div class="type-count">180+ listings</div>
+                        <a href="#" class="type-link">
+                            Browse Commercial
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Land -->
+                <div class="type-card">
+                    <div class="type-visual">
+                        <div class="type-icon-bg amber-pale">
+                            <svg viewBox="0 0 64 64" fill="none">
+                                <path d="M8 48 L20 34 L28 42 L38 26 L50 38 L58 30 L58 56 L8 56 Z" fill="#d97706" opacity="0.2"/>
+                                <path d="M8 48 L20 34 L28 42 L38 26 L50 38 L58 30" stroke="#d97706" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
+                                <line x1="8" y1="56" x2="58" y2="56" stroke="#d97706" stroke-width="2"/>
+                                <path d="M38 20 L38 8 M34 12 L38 8 L42 12" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="38" cy="8" r="3" fill="#d97706" opacity="0.4"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="type-info">
+                        <h3>Land</h3>
+                        <p>Plots and parcels for development, agriculture, or long-term investment across Cameroon.</p>
+                        <div class="type-count">160+ listings</div>
+                        <a href="#" class="type-link">
+                            Browse Land
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         FOR OWNERS
+    ══════════════════════════════════════ -->
+    <section class="for-owners section" id="for-owners">
+        <div class="container for-owners-inner">
+            <!-- Content Side -->
+            <div class="owners-content">
+                <span class="section-tag green-tag">Property Owners & Agents</span>
+                <h2>List Your Property.<br>Reach Thousands.</h2>
+                <p>Stop relying on WhatsApp posts and word-of-mouth. EstateFlow gives you a professional, centralised platform to manage and advertise your properties to a large, verified audience.</p>
+
+                <ul class="owners-benefits">
+                    <li>
+                        <div class="benefit-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                        </div>
+                        <div class="benefit-text">
+                            <strong>Free Listing Creation</strong>
+                            <span>Upload details, photos, pricing, and location in minutes</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="benefit-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                        </div>
+                        <div class="benefit-text">
+                            <strong>Full Listing Management</strong>
+                            <span>Add, edit, update, or remove listings from your owner dashboard</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="benefit-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                        </div>
+                        <div class="benefit-text">
+                            <strong>Receive Buyer Inquiries</strong>
+                            <span>Get direct messages and meeting requests from interested buyers</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="benefit-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                        </div>
+                        <div class="benefit-text">
+                            <strong>Wider Market Reach</strong>
+                            <span>Connect with buyers and tenants across Cameroon on one trusted platform</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="owners-cta">
+                    <a href="#" class="btn btn-green btn-lg">Start Listing Today</a>
+                    <a href="#" class="btn btn-ghost-dark">Learn More</a>
+                </div>
+            </div>
+
+            <!-- Dashboard Mockup -->
+            <div class="owners-visual">
+                <div class="dashboard-mockup">
+                    <div class="mockup-bar">
+                        <div class="mockup-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <div class="mockup-url">estateflow.cm/dashboard</div>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="mockup-sidebar">
+                            <div class="sidebar-logo">
+                                <img src="LOGO files/EstateFlow_Icon_Dark.png" alt="">
+                            </div>
+                            <div class="sidebar-nav">
+                                <div class="snav-item active">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                                </div>
+                                <div class="snav-item">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+                                </div>
+                                <div class="snav-item">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+                                </div>
+                                <div class="snav-item">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mockup-main">
+                            <div class="mockup-header-row">
+                                <span class="mockup-section-title">My Listings</span>
+                                <div class="mockup-add-btn">+ Add New</div>
+                            </div>
+                            <div class="mockup-listing">
+                                <div class="ml-thumb ml-sky"></div>
+                                <div class="ml-info">
+                                    <div class="ml-name">3-Bed House, Buea</div>
+                                    <div class="ml-price">12,000,000 FCFA</div>
+                                </div>
+                                <span class="ml-badge ml-active">Active</span>
+                            </div>
+                            <div class="mockup-listing">
+                                <div class="ml-thumb ml-green"></div>
+                                <div class="ml-info">
+                                    <div class="ml-name">2-Bed Apt, Douala</div>
+                                    <div class="ml-price">80,000 FCFA/mo</div>
+                                </div>
+                                <span class="ml-badge ml-active">Active</span>
+                            </div>
+                            <div class="mockup-listing">
+                                <div class="ml-thumb ml-amber"></div>
+                                <div class="ml-info">
+                                    <div class="ml-name">Land Plot, Yaounde</div>
+                                    <div class="ml-price">5,500,000 FCFA</div>
+                                </div>
+                                <span class="ml-badge ml-pending">Pending</span>
+                            </div>
+                            <div class="mockup-mini-stats">
+                                <div class="mms-item">
+                                    <span class="mms-num">24</span>
+                                    <span class="mms-lbl">Views</span>
+                                </div>
+                                <div class="mms-item">
+                                    <span class="mms-num">8</span>
+                                    <span class="mms-lbl">Messages</span>
+                                </div>
+                                <div class="mms-item">
+                                    <span class="mms-num">3</span>
+                                    <span class="mms-lbl">Meetings</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Floating Badge -->
+                <div class="owners-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                    Admin approved
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         CTA BANNER
+    ══════════════════════════════════════ -->
+    <section class="cta-banner">
+        <div class="cta-bg">
+            <div class="cta-blob cta-blob-1"></div>
+            <div class="cta-blob cta-blob-2"></div>
+        </div>
+        <div class="container cta-inner">
+            <div class="cta-icon-wrap">
+                <img src="LOGO files/EstateFlow_Icon_Light.png" alt="EstateFlow Icon">
+            </div>
+            <h2>Ready to Find Your Dream Property?</h2>
+            <p>Join thousands of users and property owners already using EstateFlow to simplify real estate in Cameroon.</p>
+            <div class="cta-actions">
+                <a href="#" class="btn btn-sky btn-lg">
+                    Create Free Account
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#" class="btn btn-outline-white btn-lg">Browse Properties</a>
+            </div>
+            <p class="cta-note">Free to search. Free to register. No hidden fees.</p>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         FOOTER
+    ══════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo-link">
+                    <img src="LOGO files/EstateFlow_Primary_Logo.png" alt="EstateFlow" class="footer-logo">
+                </a>
+                <p>Centralising property information and improving the efficiency of property advertisement and search across Cameroon.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter/X" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links-grid">
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="#">Browse Properties</a></li>
+                        <li><a href="#">List a Property</a></li>
+                        <li><a href="#">Search by Location</a></li>
+                        <li><a href="#">Property Types</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About EstateFlow</a></li>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">For Property Owners</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Centre</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Report a Listing</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2025 EstateFlow – Land &amp; Property. All rights reserved.</p>
+                <p>Developed by <strong>Aseh Victory Andongwei</strong> &nbsp;·&nbsp; LMUI, Buea, Cameroon</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ══════════════════════════════════════
+         SCRIPTS
+    ══════════════════════════════════════ -->
+    <script>
+        // Sticky navbar
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        // Mobile nav toggle
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+            navToggle.classList.toggle('active');
+        });
+        // Close nav when a link is clicked
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+                navToggle.classList.remove('active');
+            });
+        });
+
+        // Search tabs
+        document.querySelectorAll('.search-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.search-tab').forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+            });
+        });
+
+        // Steps tabs
+        document.querySelectorAll('.steps-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.steps-tab').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.steps-content').forEach(c => c.classList.remove('active'));
+                tab.classList.add('active');
+                document.getElementById('steps-' + tab.dataset.target).classList.add('active');
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', e => {
+                const target = document.querySelector(anchor.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
